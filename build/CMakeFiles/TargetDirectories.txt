@@ -1,0 +1,4 @@
+/home/bohdana1/my_project/build/CMakeFiles/calculator.dir
+/home/bohdana1/my_project/build/CMakeFiles/app.dir
+/home/bohdana1/my_project/build/CMakeFiles/edit_cache.dir
+/home/bohdana1/my_project/build/CMakeFiles/rebuild_cache.dir
